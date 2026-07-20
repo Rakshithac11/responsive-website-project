@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">MyPortfolio</a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbar">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= HOME ================= -->
+
+    <section id="home" class="hero">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 text-center text-lg-start">
+
+                    <h1>Hello, I'm</h1>
+
+                    <h2 class="display-4 fw-bold text-primary">
+                        RAKSHA
+                    </h2>
+
+                    <p class="lead">
+Web Developer | B.Tech Student
+</p>
+
+<p>
+I'm currently pursuing my B.Tech and enjoy learning web development.
+I like creating simple, responsive and user-friendly websites.
+Every project helps me improve my HTML, CSS, Bootstrap and JavaScript skills.
+I'm always excited to explore new technologies and build creative ideas.
+</p>                    
+
+<a href="#projects" class="btn btn-primary btn-lg">
+                        View Projects
+                    </a>
+
+                </div>
+
+                <div class="col-lg-6 text-center">
+
+                    <img src="profile.jpg"
+     class="img-fluid profile-img"
+     alt="Profile">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+
+    <section id="skills">
+
+        <div class="container">
+
+            <h2 class="text-center mb-5">Skills</h2>
+               <div class="row justify-content-center g-5">
+                <div class="col-md-3">
+
+                    <div class="card text-center p-4">
+
+                        <i class="bi bi-filetype-html display-4 text-danger"></i>
+
+                        <h4>HTML</h4>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="card text-center p-4">
+
+                        <i class="bi bi-filetype-css display-4 text-primary"></i>
+
+                        <h4>CSS</h4>
+
+                    </div>
+
+                </div>
+
+                                <div class="col-md-3">
+
+                    <div class="card text-center p-4">
+
+                        <i class="bi bi-filetype-js display-4 text-warning"></i>
+
+                        <h4>JavaScript</h4>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+
+   <section id="projects" class="bg-light">
+
+    <div class="container">
+
+        <h2 class="text-center mb-5">Projects</h2>
+
+        <div class="row justify-content-center">
+
+            <!-- Calculator -->
+            <div class="col-lg-4 col-md-5 mx-3 mb-4">
+
+                <div class="card project-card shadow-lg">
+
+                    <img src="Calculator.jpg" class="card-img-top" alt="Calculator">
+
+                    <div class="card-body text-center">
+
+                        <h4>Calculator</h4>
+
+                        <p>A simple calculator built using HTML, CSS and JavaScript.</p>
+
+                        <a href="calculator/index.html" class="btn btn-primary">
+                            Live Demo
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Weather App -->
+            <div class="col-lg-4 col-md-5 mx-3 mb-4">
+
+                <div class="card project-card shadow-lg">
+
+                    <img src="weather.jpg" class="card-img-top" alt="Weather App">
+
+                    <div class="card-body text-center">
+
+                        <h4>Weather App</h4>
+
+                        <p>JavaScript API based weather application.</p>
+
+                        <a href="weather/index.html" class="btn btn-primary">
+                            Live Demo
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>    <!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold">Let's Connect</h2>
+
+            <p class="text-light">
+                Feel free to send me a message. I'd love to hear from you!
+            </p>
+
+        </div>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-7 col-md-9">
+
+                <form id="contactForm">
+
+                    <input
+                        type="text"
+                        class="form-control mb-3"
+                        placeholder="Your Name"
+                        required>
+
+                    <input
+                        type="email"
+                        class="form-control mb-3"
+                        placeholder="Email"
+                        required>
+
+                    <textarea
+                        rows="5"
+                        class="form-control mb-3"
+                        placeholder="Message"
+                        required></textarea>
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary w-100">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+
+    <footer class="bg-dark text-white text-center p-4">
+
+        © 2026  | Portfolio Website
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script1.js"></script>
+
+</body>
+
+</html> 
